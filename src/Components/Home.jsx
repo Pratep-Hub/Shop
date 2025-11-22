@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import "../Components/Home.css";
 
 // Background & menu images
-import shopImg from "../assets/shop.jpg";
+import shopImg from "../assets/Shop.jpg";
 import Leef from "../assets/Leef Chicken.png";
 import Dragan from "../assets/Dragan Chicken.png";
 import Cream from "../assets/Cream Chiecken.png";
